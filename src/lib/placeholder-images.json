@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract background with blue and purple gradients.",
+      "imageUrl": "https://images.unsplash.com/photo-1669295384050-a1d4357bd1d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYnN0cmFjdCUyMGdyYWRpZW50fGVufDB8fHx8MTc2NjgzNzc1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract gradient"
+    },
+    {
+      "id": "tech-analysis",
+      "description": "A person working on a laptop with code on the screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1487724077104-5196c4e819fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXZlbG9wZXIlMjBjb2RlfGVufDB8fHx8MTc2NjkzOTc2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "developer code"
+    }
+  ]
+}
